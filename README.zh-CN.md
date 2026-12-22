@@ -79,6 +79,8 @@ AI 跑完计算器后按 DC 规则编号给出 `BLOCKER / WARNING / NOTE` 表格
 > **注意：** 数值是常见压铸合金的通用经验值，关键零件请与压铸厂及充型/凝固模拟确认。
 > 本技能是设计审查辅助工具，不是正式检验报告。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。
